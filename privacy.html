@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LocalChat Export</title>
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 36px 40px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 99px;
+      background: #ecfdf5;
+      color: #047857;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .updated {
+      color: #64748b;
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 18px;
+      color: #0f172a;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 6px;
+    }
+    p, li {
+      font-size: 15px;
+      color: #334155;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      color: #0f172a;
+    }
+    .callout {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      color: #1e3a8a;
+      font-size: 14.5px;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 640px) {
+      .wrap { margin: 16px; padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="pill">100% Browser-Local &middot; Zero Server Uploads</span>
+    <h1>Privacy Policy — LocalChat Export</h1>
+    <div class="updated">Effective Date: December 2026 &middot; Extension: LocalChat Export — AI Chat to PDF, Word &amp; Markdown</div>
+
+    <div class="callout">
+      <strong>Short version:</strong> LocalChat Export runs 100% locally inside your browser. We do not operate a backend server, we never upload, read, log, or sell your AI conversations, and we include zero analytics or tracking scripts.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p><strong>None.</strong> LocalChat Export does not collect, transmit, or store any personal data, browsing history, account credentials, or AI conversation content on any external server.</p>
+    <ul>
+      <li>All parsing, formatting, PDF rendering, Word (<code>.docx</code>) generation, Markdown, Plain Text, CSV, and JSON exports are executed strictly inside your local browser session.</li>
+      <li>You can verify this at any time by opening Chrome DevTools &rarr; Network tab while exporting.</li>
+    </ul>
+
+    <h2>2. Local Storage Only</h2>
+    <p>LocalChat Export uses Chrome's built-in <code>chrome.storage.local</code> solely on your own device to:</p>
+    <ul>
+      <li>Temporarily pass the formatted conversation from the extension popup to the local PDF preview tab (<code>print.html</code>).</li>
+      <li>Store your local extension preferences or license status if applicable.</li>
+    </ul>
+    <p>This data never leaves your computer and is cleared when you uninstall the extension or clear extension storage.</p>
+
+    <h2>3. Why Each Browser Permission Is Needed</h2>
+    <ul>
+      <li><strong><code>activeTab</code> &amp; <code>scripting</code>:</strong> Used only when you click the extension icon on a supported AI chat page (<code>chatgpt.com</code>, <code>chat.openai.com</code>, <code>claude.ai</code>, <code>gemini.google.com</code>) to read the rendered conversation DOM and capture local visual widgets into your export.</li>
+      <li><strong><code>host_permissions</code> (AI chat sites &amp; their official image CDNs):</strong> Used solely to read conversation content and embed images already visible in your chat (such as uploaded photos and AI-generated images) locally into your exported PDF, Word, or Markdown file.</li>
+      <li><strong><code>declarativeNetRequestWithHostAccess</code>:</strong> Used temporarily during local export so your browser's own authenticated session can read full-resolution image pixels from official ChatGPT, Claude, and Gemini image CDNs into an offline local canvas without sending images to any third-party server. The temporary session rule is removed immediately after image embedding completes.</li>
+      <li><strong><code>storage</code> &amp; <code>unlimitedStorage</code>:</strong> Used strictly on your device to pass multi-image conversations from the popup to the local PDF print preview page without hitting Chrome's default 10 MB local storage limit.</li>
+    </ul>
+
+    <h2>4. Third-Party Services &amp; Analytics</h2>
+    <p>LocalChat Export contains <strong>no analytics, no advertising SDKs, no crash telemetry, and no third-party tracking scripts</strong>. The extension never sends your chat content to any third party.</p>
+    <p>If you voluntarily open our optional Feedback Form link to report a bug or suggestion, only the information you explicitly choose to type and submit in that Google Form is shared with the developer.</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>If this Privacy Policy is updated in the future, the revised version will be posted on this page with an updated effective date.</p>
+
+    <h2>6. Contact &amp; Feedback</h2>
+    <p>Questions about privacy or bug reports? Reach us anytime via our <a href="https://docs.google.com/forms/d/e/1FAIpQLScSM5iJ3rbvdMT971nT8go6U9GyJ52usFmujispRbioWZcupA/viewform" target="_blank" rel="noopener">Beta Feedback &amp; Support Form</a>.</p>
+  </main>
+</body>
+</html>
